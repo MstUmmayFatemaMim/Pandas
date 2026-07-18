@@ -1,0 +1,11 @@
+,Patient_ID,Name,Age,Department,Doctor,Bill
+0,101,Mim,24,Cardiology,Dr. A,5000
+1,102,John,45,Neurology,Dr. B,12000
+2,103,Alice,30,Cardiology,Dr. A,7000
+3,104,David,60,Orthopedics,Dr. C,15000
+4,105,Sara,38,Neurology,Dr. B,9000
+5,106,Tom,50,Cardiology,Dr. A,11000
+6,107,Nina,27,Orthopedics,Dr. C,8000
+7,108,Alex,41,Neurology,Dr. B,10000
+8,109,Eva,33,Cardiology,Dr. A,6000
+9,110,Ryan,55,Orthopedics,Dr. C,14000

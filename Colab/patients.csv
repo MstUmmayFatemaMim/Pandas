@@ -1,0 +1,13 @@
+Patient_ID,Patient_Name,Department,Doctor,Gender,Age,Bill,Stay_Days,Insurance
+101,Mim,Cardiology,Dr. A,Female,24,5000,2,Yes
+102,John,Neurology,Dr. B,Male,45,12000,5,No
+103,Alice,Cardiology,Dr. A,Female,30,7000,3,Yes
+104,David,Orthopedics,Dr. C,Male,60,15000,7,No
+105,Sara,Neurology,Dr. B,Female,38,9000,4,Yes
+106,Tom,Cardiology,Dr. A,Male,50,11000,5,Yes
+107,Nina,Orthopedics,Dr. C,Female,27,8000,3,No
+108,Alex,Neurology,Dr. B,Male,41,10000,4,Yes
+109,Eva,Cardiology,Dr. A,Female,33,6000,2,No
+110,Ryan,Orthopedics,Dr. C,Male,55,14000,6,Yes
+111,Sophia,Cardiology,Dr. D,Female,29,13000,5,No
+112,Chris,Neurology,Dr. D,Male,47,9000,4,Yes

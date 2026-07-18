@@ -1,0 +1,9 @@
+,emp_id,name,department,salary,experience_years,city
+0,101,Rahim,CSE,55000.0,3,Dhaka
+1,102,Karim,EEE,48000.0,2,Chittagong
+2,103,Salma,CSE,62000.0,5,Dhaka
+3,104,Tania,BBA,39000.0,1,Sylhet
+4,105,Jahid,CSE,71000.0,7,Dhaka
+5,106,Nadia,EEE,,4,Khulna
+6,107,Sohel,BBA,42000.0,2,Sylhet
+7,108,Mitu,CSE,58000.0,6,Dhaka

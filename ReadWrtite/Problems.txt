@@ -1,0 +1,26 @@
+# Lesson 1 Practice — Scenario Based (5 Problems)
+
+**Scenario:** আপনি একটা software company-তে কাজ করেন, যেখানে HR department আপনাকে বিভিন্ন employee-related data নিয়ে কাজ করতে বলছে।
+
+---
+
+**Problem 1** — HR আপনাকে একটা ছোট list দিয়েছে 3 জন নতুন employee-র (`name`, `department`, `joining_year`)। আপনাকে এই data থেকে একটা **DataFrame** বানাতে হবে, যেখানে index হবে তাদের `emp_id` (101, 102, 103)।
+
+---
+
+**Problem 2** — Company-র **payroll system** থেকে একটা `salary_data.csv` ফাইল export করা হয়েছে, যার প্রথম column-টা হলো `emp_id` (যেটা actually unique identifier, regular column হওয়া উচিত না)। এই CSV টা এমনভাবে read করুন যাতে `emp_id` column-টা সরাসরি **index** হিসেবে set হয়ে যায়, আলাদা column না থেকে।
+
+---
+
+**Problem 3** — আপনি একটা নতুন project শুরু করেছেন যেখানে শুধু একটা single column-এর data লাগবে — গত ৫ মাসের company **revenue** (in lakh taka): `[45, 52, 48, 61, 58]`। এটাকে একটা pandas **Series** বানান, আর প্রতিটা value-র জন্য month-name (`Jan`, `Feb`, `Mar`, `Apr`, `May`) কে index বানান।
+
+---
+
+**Problem 4** — আপনার manager জিজ্ঞেস করলেন "আমাদের employee dataset-টা কত বড়, আর প্রথম কয়েকটা row দেখা যায়?" — এই দুইটা প্রশ্নের উত্তর দেওয়ার জন্য উপযুক্ত pandas function ব্যবহার করুন (dataset-এর shape আর প্রথম 5 row একসাথে দেখান)।
+
+---
+
+**Problem 5** — আপনি `employees` DataFrame-এ একটা নতুন column যুক্ত করেছেন (`bonus_eligible`)। এখন এই updated DataFrame-টা একটা নতুন CSV ফাইলে (`updated_employees.csv`) সেভ করতে হবে, কিন্তু পুরোনো default index (0,1,2...) যেন CSV-তে আলাদা column হিসেবে না যায় — সেটা বাদ দিয়ে সেভ করুন।
+
+---
+

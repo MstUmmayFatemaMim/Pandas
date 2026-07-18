@@ -1,0 +1,41 @@
+,OrderID,CustomerName,Product,Category,Quantity,Price,OrderDate,Shipped,Country,critic
+0,1001,John Smith,Laptop,Electronics,1,1200.0,6/1/2024,Yes,USA,everyone
+1,1002,Sarah Lee,Headphones,Electronics,2,150.0,6/3/2024,No,Canada,everyone
+2,1003,Ali Khan,Office Chair,Furniture,1,300.0,6/4/2024,Yes,UAE,everyone
+3,1004,Alice Wong,Desk Lamp,Furniture,3,45.0,6/5/2024,Yes,Singapore,everyone
+4,1005,Carlos Mendez,Keyboard,Electronics,2,80.0,6/6/2024,No,Mexico,everyone
+5,1006,Nora Ibrahim,Notebook,Stationery,5,5.0,6/7/2024,Yes,UAE,everyone
+6,1007,Emily Davis,Standing Desk,Furniture,1,450.0,6/8/2024,Yes,UK,everyone
+7,1008,James Park,Monitor,Electronics,2,220.0,6/9/2024,No,South Korea,everyone
+8,1009,Maria Rossi,Pen,Stationery,10,1.5,6/10/2024,Yes,Italy,everyone
+9,1010,Takeshi Nakamura,Mouse,Electronics,1,35.0,6/11/2024,Yes,Japan,everyone
+10,1011,Sophie Martin,Webcam,Electronics,1,85.0,6/12/2024,Yes,France,everyone
+11,1012,Raj Patel,File Cabinet,Furniture,2,180.0,6/13/2024,No,India,everyone
+12,1013,Emma Wilson,Stapler,Stationery,3,12.0,6/14/2024,Yes,Australia,everyone
+13,1014,Diego Rodriguez,USB Drive,Electronics,5,25.0,6/15/2024,Yes,Spain,everyone
+14,1015,Lisa Chen,Bookshelf,Furniture,1,280.0,6/16/2024,No,China,everyone
+15,1016,Ahmed Hassan,Printer Paper,Stationery,20,8.0,6/17/2024,Yes,Egypt,everyone
+16,1017,Anna Kowalski,Wireless Mouse,Electronics,2,45.0,6/18/2024,Yes,Poland,everyone
+17,1018,Michael Brown,Desk Organizer,Furniture,1,65.0,6/19/2024,No,USA,everyone
+18,1019,Yuki Tanaka,Calculator,Electronics,1,15.0,6/20/2024,Yes,Japan,everyone
+19,1020,Fatima Al-Zahra,Whiteboard,Furniture,1,120.0,6/21/2024,Yes,Saudi Arabia,everyone
+20,1021,David Thompson,Highlighters,Stationery,8,3.5,6/22/2024,No,Canada,everyone
+21,1022,Isabella Silva,Bluetooth Speaker,Electronics,1,95.0,6/23/2024,Yes,Brazil,everyone
+22,1023,Oliver Schmidt,Office Plant,Furniture,2,35.0,6/24/2024,Yes,Germany,everyone
+23,1024,Zara Ahmed,Sticky Notes,Stationery,15,4.0,6/25/2024,No,Pakistan,everyone
+24,1025,Lucas Anderson,Tablet Stand,Electronics,1,28.0,6/26/2024,Yes,Sweden,everyone
+25,1026,Chloe Dubois,Paper Shredder,Electronics,1,75.0,6/27/2024,Yes,France,everyone
+26,1027,Miguel Torres,Desk Chair Mat,Furniture,1,22.0,6/28/2024,No,Argentina,everyone
+27,1028,Nina Petrov,Binder Clips,Stationery,12,2.5,6/29/2024,Yes,Russia,everyone
+28,1029,Seo-yeon Kim,Wireless Keyboard,Electronics,1,110.0,6/30/2024,Yes,South Korea,everyone
+29,1030,Giuseppe Romano,Desk Calendar,Furniture,1,18.0,7/1/2024,No,Italy,everyone
+30,1031,Amira Hassan,USB Hub,Electronics,1,32.0,7/2/2024,Yes,Morocco,everyone
+31,1032,Thomas Müller,Document Scanner,Electronics,1,140.0,7/3/2024,Yes,Germany,everyone
+32,1033,Sofia Rodriguez,Desk Drawer Organizer,Furniture,1,42.0,7/4/2024,No,Colombia,everyone
+33,1034,Alex Johnson,Index Cards,Stationery,100,0.8,7/5/2024,Yes,USA,everyone
+34,1035,Yuki Yamamoto,Monitor Stand,Electronics,1,55.0,7/6/2024,Yes,Japan,everyone
+35,1036,Emma Thompson,Desk Lamp with USB,Furniture,1,68.0,7/7/2024,No,UK,everyone
+36,1037,Carlos Santos,Wireless Earbuds,Electronics,1,125.0,7/8/2024,Yes,Portugal,everyone
+37,1038,Leila Mansouri,Desk Pad,Furniture,1,28.0,7/9/2024,Yes,Iran,everyone
+38,1039,Daniel Kim,Power Strip,Electronics,2,18.0,7/10/2024,No,South Korea,everyone
+39,1040,Anna Ivanova,Desk Clock,Furniture,1,35.0,7/11/2024,Yes,Ukraine,everyone

@@ -1,0 +1,11 @@
+,Patient_ID,Patient_Name,Department,Age,Bill,Stay_Days,Insurance
+0,101,Mim,Cardiology,24,5000,2.0,Yes
+1,102,John,Neurology,45,12000,5.0,No
+2,103,Alice,,,7000,3.0,Yes
+3,104,David,Orthopedics,60,,,Unknown
+4,105,Sara,Neurology,38,9000,4.0,Yes
+5,106,Tom,Cardiology,50,11000,5.0,
+6,107,Nina,Orthopedics,27,8000,3.0,No
+7,108,Alex,,41,10000,4.0,Yes
+8,109,Eva,Cardiology,33,6000,2.0,No
+9,110,Ryan,Orthopedics,,14000,6.0,Unknown
